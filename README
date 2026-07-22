@@ -6,7 +6,9 @@ My first Python project: a basic calculator built using Python.
 - Addition
 - Subtraction
 - Multiplication
-- Division
+- Division 
+- Power 
+- Modulus 
 
 ## How to Run
 1. Install Python.
@@ -16,9 +18,9 @@ My first Python project: a basic calculator built using Python.
 
 ## For example 
 
-  entre first number : 45
-  entre operator ( +,-,*,/):*
-  entre second number: 2
+  Entre first number : 45
+  Entre operator ( +,-,*,/,**,%):*
+  Entre second number: 2
    
   Result : 90
    
